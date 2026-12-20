@@ -96,3 +96,7 @@ The engine's settings are read from `engine/.env`:
 ## Not advice
 
 HEXTRACE reports what the chain shows at a block. It does not say a token is safe, and it does not label people. The decision stays with the reader.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Uniswap's contracts, the paintings and third-party logos keep their own licenses.
