@@ -1,0 +1,30 @@
+# Only the public parts of HEXTRACE are tracked. Everything else in this folder (plans, research, reports, server
+# notes) stays on this computer.
+/*
+!/.gitignore
+!/README.md
+!/engine/
+!/web/
+!/launch/
+
+# Internal notes
+/launch/README.md
+/engine/README.md
+/engine/replay/
+**/AGENTS.md
+**/CLAUDE.md
+
+# Secrets and data
+.env
+.env.*
+!.env.example
+/engine/data/
+*.db
+*.db-*
+
+# Build output and dependencies
+node_modules/
+.next/
+*.tsbuildinfo
+*.log
+*.log.err

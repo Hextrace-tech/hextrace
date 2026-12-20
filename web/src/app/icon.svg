@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>HEXTRACE</title><g transform="translate(-9.98 -9.98) scale(1.078)">
+  <!-- HEXTRACE · Block pulse. A flat reading line runs into a block, rises only where it meets it (60°, the hexagon's
+       own angle), and stops at a pinned point. One closed path: the line is cut out of the hexagon, not drawn on it. -->
+  <path fill="#e9b75f" d="M29.3 142H58.23L89.4 88H166.59L192.58 133.01A19 19 0 1 1 175.26 143.01L155.05 108H100.95L69.77 162H29.3V185L128 242L226.7 185V71L128 14L29.3 71Z"/>
+</g></svg>

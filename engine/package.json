@@ -1,0 +1,29 @@
+{
+  "name": "@hextrace/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HEXTRACE fact engine: reads Ethereum launches and returns block-pinned facts (read / unknown / revert).",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "scan": "node --env-file-if-exists=.env --experimental-strip-types --no-warnings src/cli/scan.ts",
+    "inspect": "node --env-file-if-exists=.env --experimental-strip-types --no-warnings src/cli/inspect.ts",
+    "replay": "node --env-file-if-exists=.env --experimental-strip-types --no-warnings src/cli/replay.ts",
+    "serve": "node --env-file-if-exists=.env --experimental-strip-types --no-warnings src/cli/serve.ts"
+  },
+  "dependencies": {
+    "viem": "2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.70.2"
+  }
+}
