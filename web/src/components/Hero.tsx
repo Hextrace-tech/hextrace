@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import harbor from "../../public/art/harbor-lane-1846.jpg";
+import wilderness from "../../public/art/wilderness-gifford-1866.jpg";
 import type { LaunchRow } from "@/lib/engine";
 import { type Examples, useExamples } from "@/lib/examples";
 import { BOT_USERNAME } from "./Brand";
@@ -52,7 +52,7 @@ export function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-art" aria-hidden>
-        <Image src={harbor} alt="" fill preload sizes="100vw" placeholder="blur" className="hero-img" />
+        <Image src={wilderness} alt="" fill preload sizes="100vw" placeholder="blur" className="hero-img" />
         <div className="hero-veil" />
       </div>
 
@@ -96,7 +96,7 @@ export function Hero() {
       </div>
 
       <p className="art-credit">
-        Fitz Henry Lane, <em>Harbor of Boston</em>, c. 1846 · Cleveland Museum of Art, CC0
+        Sanford Robinson Gifford, <em>A Home in the Wilderness</em>, 1866 · Cleveland Museum of Art, CC0
       </p>
     </section>
   );

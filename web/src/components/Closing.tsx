@@ -83,7 +83,7 @@ export function Footer() {
         <div className="footer-base">
           <Logo />
           <p className="c-faint">
-            Read-only facts for informational purposes. Not financial advice. Paintings by F. H. Lane, W. Bradford, M. J. Heade and F. E.
+            Read-only facts for informational purposes. Not financial advice. Paintings by S. R. Gifford, W. Bradford, M. J. Heade and F. E.
             Church, from the Cleveland Museum of Art Open Access collection (CC0). Ethereum, Uniswap, Etherscan, Alchemy, Telegram and other logos belong to their owners and only mark the data sources and pairs HEXTRACE reads.
           </p>
           <p className="mono c-faint">In development · 2026</p>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import harbor from "../../../../public/art/harbor-lane-1846.jpg";
+import wilderness from "../../../../public/art/wilderness-gifford-1866.jpg";
 import { BrandIcon, type BrandName, quoteBrand } from "@/components/Brand";
 import { Footer } from "@/components/Closing";
 import { LogoMark } from "@/components/Logo";
@@ -268,7 +268,7 @@ export default async function LaunchPage({ params }: Props) {
           {/* Who this launch is */}
           <header className="lp-head">
             <div className="lp-cover" aria-hidden>
-              <Image src={harbor} alt="" fill sizes="60vw" placeholder="blur" />
+              <Image src={wilderness} alt="" fill sizes="60vw" placeholder="blur" />
             </div>
             <div className="lp-head-main">
               <div className="lp-id">
